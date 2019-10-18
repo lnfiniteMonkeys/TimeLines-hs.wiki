@@ -1,6 +1,6 @@
 One of the dependencies for TimeLines to work is `libsndfile`, a C library that deals with sound files (which TimeLines actually uses to store its control signals, not sound!). This has proven tricky to install and link successfully on Windows, so the following steps will hopefully help. Don't worry, you will only have to do this once, and hopefully future versions will bypass this dependency alltogether.
 
-**NOTE:** The [Haskell Platform](https://www.haskell.org/platform/) should be already installed before you try this, as well as this repository should be cloned somewhere on your machine (your home directory is recommended).
+**NOTE:** The [Haskell Platform](https://www.haskell.org/platform/) should be already installed before you try this, as well as this repository should be cloned somewhere on your machine (by default in the `~/timelines` directory).
 
 1. Firstly, open the command prompt and navigate to where you cloned the TimeLines source code (i.e. this repo). Run `stack build` inside that directory and wait while it downloads and sets up everything. This step will eventually fail with the error `Missing (or bad) C library: sndfile`, that's normal and we'll fix this error in the following steps.
 2. Navigate to `C:\Users\<YourUserName>\AppData\Local\Programs\stack\x86_64-windows\msys2-20180531`, replacing your username. If you can't find the AppData folder you might need to enable viewing of hidden files and folders. The numbers at the end of the msys2 directory may differ depending on your installation, don't worry about that.
